@@ -1,0 +1,27 @@
+# Hyper Phosphor: Phosphor green over flat black. Generated; do not edit.
+background = #000000
+foreground = #EFFFF2
+cursor-color = #2BFF6E
+cursor-text = #000000
+selection-background = #0A4A22
+selection-foreground = #EFFFF2
+
+palette = 0=#000000
+palette = 1=#FF4D4D
+palette = 2=#25D95F
+palette = 3=#D8E03A
+palette = 4=#4C8DFF
+palette = 5=#D065E0
+palette = 6=#25CFA6
+palette = 7=#C2D9C8
+palette = 8=#697F70
+palette = 9=#FF8585
+palette = 10=#7DFFA3
+palette = 11=#F2FF7A
+palette = 12=#8CB6FF
+palette = 13=#EBA0F7
+palette = 14=#7BFFDC
+palette = 15=#EFFFF2
+
+# The animated background; the installer puts the shader here.
+custom-shader = ~/.config/ghostty/shaders/hyper-phosphor.glsl

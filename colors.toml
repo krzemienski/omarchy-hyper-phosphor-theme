@@ -1,0 +1,36 @@
+# hyper-phosphor: Phosphor green over flat black. Generated from share/hyper-themes/palettes/hyper-phosphor.toml; do not edit.
+mode = "dark"
+
+accent = "#2BFF6E"
+selection = "#0A4A22"
+muted = "#697F70"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#121C15"
+
+foreground = "#C2D9C8"
+dark_foreground = "#65806D"
+light_foreground = "#D8EBDD"
+bright_foreground = "#EFFFF2"
+
+red = "#FF4D4D"
+yellow = "#D8E03A"
+orange = "#FF9A3D"
+green = "#25D95F"
+cyan = "#25CFA6"
+blue = "#4C8DFF"
+magenta = "#D065E0"
+brown = "#97892C"
+
+bright_red = "#FF8585"
+bright_yellow = "#F2FF7A"
+bright_green = "#7DFFA3"
+bright_cyan = "#7BFFDC"
+bright_blue = "#8CB6FF"
+bright_magenta = "#EBA0F7"
+
+# Focused windows glow in the theme's two colours; unfocused ones stay dark grey.
+hyprland_active_border = "rgba(2bff6eee) rgba(b6ff3bee) 45deg"
+hyprland_inactive_border = "rgba(333333aa)"
